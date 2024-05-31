@@ -1,1 +1,4 @@
-JUHBZBOX
+This is an app that focuses on improving the user's observation skills. At the start interface, you will be able to choose different color patterns to start. Each pattern corresponds to a different countdown number of seconds, so you need to choose the pattern according to your challenge level.
+Once you start, you will see multiple patterns and a countdown timer. At this time, you need to concentrate and remember the positions of these patterns. When the countdown is over, the system will randomly swap the positions of two of the patterns. Your task is to find one of the changed patterns to continue. This app will not only help you improve your observation skills, but also bring you the fun of finding and discovering. See how many points you can get!
+![Simulator Screenshot - iPhone 8 Plus - 2024-05-31 at 21 03 34](https://github.com/weqrewqre/JUHBZBOX/assets/157354431/83fc7f7d-ab47-4eb6-9c01-b3034ab4611c)
+# **Email:[oiuxvdsMarquardt5510@hotmail.com](mailto:oiuxvdsMarquardt5510@hotmail.com)**
